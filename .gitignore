@@ -1,0 +1,29 @@
+# working notes stay on your computer and in the project zip: never in the repository
+notes/
+
+# builds
+build*/
+CMakeUserPresets.json
+*.exe
+*.obj
+*.pdb
+__pycache__/
+*.pyc
+
+# editors and operating systems
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# private things
+.env*
+*.pem
+*.p12
+*.pfx
+.claude/
+.cursor/
+CLAUDE.md
+AGENTS.md

@@ -1,0 +1,17 @@
+BasedOnStyle: LLVM
+IndentWidth: 4
+AccessModifierOffset: -4
+ColumnLimit: 120
+BreakBeforeBraces: Allman
+SpaceBeforeParens: NonEmptyParentheses
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortLambdasOnASingleLine: All
+AlwaysBreakTemplateDeclarations: Yes
+PointerAlignment: Left
+IndentPPDirectives: BeforeHash
+NamespaceIndentation: None
+SortIncludes: Never
+Cpp11BracedListStyle: false
+PackConstructorInitializers: Never

@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Peculiar Equalizer manual</title><style>
+@page{size:A4;margin:18mm}
+body{font:11pt/1.5 "Liberation Sans",Arial,sans-serif;max-width:760px;margin:0 auto;color:#151515;background:#fff}
+h1{font-size:26pt;margin:0} h2{font-size:15pt;margin-top:26px;border-bottom:2px solid #888;break-after:avoid}
+img{display:block;width:46%;margin:16px auto} table{border-collapse:collapse;width:calc(100% - 2px)} tr{break-inside:avoid}
+td,th{border:1px solid #bbb;padding:5px 9px;text-align:left;vertical-align:top} code{background:#eee;padding:1px 4px}</style>
+<h1>Peculiar Equalizer</h1><p>Manual, version {{VERSION}}</p>
+<img src="gallery/window.jpg" alt="The window of Peculiar Equalizer">
+<p>A four-band equalizer in the manner of a pedal, with double knobs. Inspired by the Boss PQ-4, a parametric equalizer pedal, and modelled from its schematic. There is no affiliation with its maker, the name belongs to its owner, and this is not an exact copy.</p>
+<h2>First sound</h2>
+<ol><li>Install it: see <code>INSTALL.txt</code> in the download.</li>
+<li>Put it on a track. With every knob at 12 o'clock it leaves the sound as it is.</li>
+<li>Turn a level first, then its frequency. To find a problem, boost a band, turn the frequency until it sounds worst, and then cut there.</li></ol>
+<h2>Double knobs</h2>
+<p>The first three knobs are two in one: a small knob in the middle, and a ring around it. The key below each pair says what they do: a dot for the inner knob, a ring for the outer one. A yellow label shows the exact value of the one under your mouse.</p>
+<h2>Controls</h2>
+<table><tr><th>Control</th><th>What it does</th></tr>
+<tr><td>Low (outer ring)</td><td>All of the bass, up to about 18 dB up or down. At full strength it reaches into the low middle.</td></tr>
+<tr><td>Presence (inner)</td><td>All of the treble, up to about 20 dB up or down at the very top.</td></tr>
+<tr><td>Middle: Level (inner), Freq (ring)</td><td>Up to 18 dB up or down around one frequency, from 94 Hz to 1.8 kHz.</td></tr>
+<tr><td>High: Level (inner), Freq (ring)</td><td>The same, from 445 Hz to 8.7 kHz. Middle and High may overlap.</td></tr>
+<tr><td>Level</td><td>Loudness of the whole sound, up to 18 dB up or down. As in the pedal it comes before the four bands.</td></tr>
+<tr><td>IN and OUT</td><td>Trims of up to 24 dB before and after the pedal. Drag up or down.</td></tr>
+<tr><td>Bypass</td><td>Click the rubber part. The Check lamp is on when the effect is on.</td></tr></table>
+<h2>Good to know</h2>
+<ul><li>Knobs: drag up or down, hold Shift for fine steps, double-click for the starting position. The levels hold for a moment at 12 o'clock.</li>
+<li>Half a turn gives less than half of the effect: a band adds about 7 dB halfway and 18 dB at the end.</li>
+<li><b>Boosts add up.</b> Turn OUT down when the track gets too loud.</li>
+<li>With a very hot track and large boosts it distorts, like a pedal on a strong supply. Turn IN down and OUT up by the same amount to avoid that.</li>
+<li>A mono track stays mono, and a stereo track stays stereo. There is no latency.</li></ul>
+<h2>Licence and credits</h2>
+<p>Designed by Rutger @ Nucleon FX. Copyright (C) 2026 Rutger Ockhorst (Nucleon FX). Free software under the GNU Affero General Public License, version 3, without any warranty. Source code: https://github.com/nucleonfx/Peculiar_Equalizer</p>
+<p>Made with JUCE. The file THIRD_PARTY_NOTICES.md in the download lists all parts by others. VST is a registered trademark of Steinberg Media Technologies GmbH.</p>
+</html>

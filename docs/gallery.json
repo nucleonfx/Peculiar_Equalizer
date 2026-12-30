@@ -1,0 +1,31 @@
+{
+  "formats": [
+    "VST3",
+    "AU"
+  ],
+  "signed": false,
+  "manual": "docs/PeculiarEqualizer_Manual.pdf",
+  "notes": [
+    "The macOS version has not been tested on a Mac yet.",
+    "Inspired by the Boss PQ-4, a parametric equalizer pedal, and modelled from its schematic. There is no affiliation with its maker, the name belongs to its owner, and this is not an exact copy."
+  ],
+  "plugins": [
+    {
+      "order": 90,
+      "name": "Peculiar Equalizer",
+      "file": "Peculiar Equalizer",
+      "description": "A four-band pedal equalizer with double knobs and no latency.",
+      "about": "An equalizer modelled from the schematic of a pedal: Low, Presence, and two bands with their own frequency.",
+      "tags": [
+        "equalizer",
+        "tone",
+        "pedal"
+      ],
+      "types": [
+        "Equalizer"
+      ],
+      "picture": "docs/gallery/window.png",
+      "thumbnail": "docs/gallery/card.png"
+    }
+  ]
+}

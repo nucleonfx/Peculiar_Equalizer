@@ -1,0 +1,22 @@
+Peculiar Equalizer 1.0
+Not signed: your system may warn about it (see below). The manual is PeculiarEqualizer_Manual.pdf.
+
+WINDOWS (Windows 10 or later, 64-bit, a processor with AVX2: Intel Core or AMD Ryzen, about 2013 or newer)
+Copy the folder "Peculiar Equalizer.vst3" to
+  C:\Program Files\Common Files\VST3
+and rescan plugins in your DAW. The maker is Nucleon FX.
+If Windows says it protected your PC: More info > Run anyway. Only do that with the download from our own page.
+
+MACOS (11 or later, Apple silicon and Intel)
+Copy "Peculiar Equalizer.vst3" to
+  ~/Library/Audio/Plug-Ins/VST3
+For Logic and GarageBand, copy "Peculiar Equalizer.component" to
+  ~/Library/Audio/Plug-Ins/Components
+macOS blocks plugins that are not notarised. Run these lines once in Terminal, then rescan:
+  xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/"Peculiar Equalizer.vst3"
+  xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/Components/"Peculiar Equalizer.component"
+
+LICENCE AND SOURCE CODE
+Copyright (C) 2026 Rutger Ockhorst (Nucleon FX)
+Free software under the GNU Affero General Public License, version 3 (see LICENSE), without any warranty.
+Source code of this version: https://github.com/nucleonfx/Peculiar_Equalizer/tree/v1.0
